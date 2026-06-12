@@ -1,43 +1,47 @@
 # Hi there, I'm Julien Vivian GBADIN WOBOUSSOU 👋
 
-### 🚀 Aerospace Engineering Student | Propulsion & Aerodynamics Enthusiast
-I am a computational and experimental aerospace engineering student focused on design-building high-power rocketry projects. I leverage code to simulate, analyze, and optimize flight dynamics, aerodynamic structures, and propulsion systems.
+### 🚀 Aerospace Engineering Student
+I am an aerospace engineering student focused on aerodynamics and propulsion. I am currently developing my skills in **Python** and **MATLAB** while leveraging CAD tools to design, model, and simulate high-power rocketry projects.
 
 - 🌍 Based in Rabat, Morocco
-- 💼 Open to collaboration on amateur rocketry and open-source aerospace software
 - 📧 Contact: gbadinv@gmail.com
 
 ---
 
-## 🛠️ Technical Arsenal
+## 🛠️ Technical Toolkit
 
-### 💻 Languages & Computation
+### 📐 Computer-Aided Design (CAD)
+![SolidWorks](https://img.shields.io/badge/SolidWorks-EA2128?style=flat-square&logo=solidworks&logoColor=white)
+![CATIA](https://img.shields.io/badge/CATIA-005680?style=flat-square&logo=dassaultsystemes&logoColor=white)
+![FreeCAD](https://img.shields.io/badge/FreeCAD-8A91A5?style=flat-square&logo=freecad&logoColor=white)
+
+### 💻 Programming & Computation
 ![Python](https://img.shields.io/badge/python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
 ![MATLAB](https://img.shields.io/badge/MATLAB-ED6B21?style=flat-square&logo=MathWorks&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
 
-### 🚀 Aerospace Engineering Tools
+### 🚀 Aerospace Simulation
 ![OpenRocket](https://img.shields.io/badge/OpenRocket-Simulation-green?style=flat-square)
-![SolidWorks](https://img.shields.io/badge/SolidWorks-CAD-red?style=flat-square)
-![Ansys](https://img.shields.io/badge/ANSYS-CFD%20%2F%20FEA-gold?style=flat-square)
 
 ---
 
-## 📐 Current Engineering Focus Areas
+## 📐 Current Focus Areas
 
-* **Propulsion System Modeling:** Simulating internal ballistics, characteristic exhaust velocity ($c^*$), and nozzle expansion geometry for solid/hybrid rocket motors.
-* **Aerodynamic Optimization:** Utilizing numerical methods to compute dynamic stability derivatives, center of pressure ($CP$) shifts across subsonic regimes, and drag coefficients ($C_d$).
-* **Flight Data Analysis:** Developing Python pipelines to parse, filter, and visualize real telemetry data (accelerometer, gyroscope, barometer) from high-power rocket flights.
+* **3D Aerospace Modeling:** Designing rocket structural components, nose cones, and fin matrices using CATIA, SolidWorks, and FreeCAD.
+* **Flight Simulation:** Building and testing digital rocket profiles in OpenRocket to optimize flight stability margins.
+* **Engineering Computation:** Learning to use Python and MATLAB to analyze flight trajectories and process engineering data.
 
 ---
 
-## 📊 System Performance Metrics
+## 📊 GitHub System Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=gbadinv-boop&show_icons=true&theme=tokyonight&count_private=true" alt="Julien's GitHub Stats" />
 </p>
 
-### 📜 "In thrust we trust, but in data we check." 
+---
+
+### 📜 "First, you have to build the machine that builds the machine. Then, you fly."
+*Feel free to explore my repositories or reach out for aerospace-related collaborations!*
 *Feel free to explore my repositories, open an issue, or reach out for aerospace-related collaborations!*Hi there 👋
 
 <!--
